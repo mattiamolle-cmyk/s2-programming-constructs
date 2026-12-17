@@ -24,3 +24,4 @@ Repository for Session 2 exercises in Python and R, organized into a standard pr
 - Python 3 (standard library only)
 - R / Rscript (base R only)
 - `gemini-flash-latest` (checked 2026-12-17)
+- `Gemini 3.6 Flash` (checked 2026-12-17 — validated Exercise 3 `AGENTS.md` compliance)
