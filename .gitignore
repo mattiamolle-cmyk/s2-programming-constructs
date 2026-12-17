@@ -1,0 +1,14 @@
+# secrets
+.env
+*.key
+
+# data (large / regenerable)
+data/raw/
+
+# machine / tooling junk
+.DS_Store
+.Rproj.user/
+.Rhistory
+.venv/
+__pycache__/
+*.pyc
