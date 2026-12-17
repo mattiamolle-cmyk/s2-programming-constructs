@@ -23,3 +23,4 @@ Repository for Session 2 exercises in Python and R, organized into a standard pr
 ## What does this depend on?
 - Python 3 (standard library only)
 - R / Rscript (base R only)
+- `gemini-flash-latest` (checked 2026-12-17)
